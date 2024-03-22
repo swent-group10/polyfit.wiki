@@ -28,9 +28,10 @@ Design the Figma user flow for the signup screen and the weather recipe suggesti
 
 ### April
 - **What did I work on?** 
+Designed in Figma the user flow for taking pictures to obtain nutritional info, sharing information about a meal, and the overview of the app. Added user story to the Scrum board.
 - **What am I going to work on?** \
-Develop a few user stories, and add to Figma the user flow for taking pictures to obtain nutritional info and sharing information about a meal.
-- **What issues are blocking me?** 
+Pick a user story to work on.
+- **What issues are blocking me?** No blockers.
 - **Team decision on blockers:** 
 
 ### Charles
