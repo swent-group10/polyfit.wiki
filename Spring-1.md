@@ -20,10 +20,11 @@ Create the user flow for the sign-in process.
 
 ### Mesha
 - **What did I work on?** \
-Set the GitHub repository and organization.
+Set the GitHub repository and organization. Designed the Figma user flow for the signup screen and the weather recipe suggestion feature.
 - **What am I going to work on?** \
-Design the Figma user flow for the signup screen and the weather recipe suggestion feature.
-- **What issues are blocking me?** 
+Develop user stories.
+- **What issues are blocking me?** \
+No Blockers
 - **Team decision on blockers:** 
 
 ### April
@@ -31,7 +32,8 @@ Design the Figma user flow for the signup screen and the weather recipe suggesti
 Designed in Figma the user flow for taking pictures to obtain nutritional info, sharing information about a meal, and the overview of the app. Added user story to the Scrum board.
 - **What am I going to work on?** \
 Pick a user story to work on.
-- **What issues are blocking me?** No blockers.
+- **What issues are blocking me?** \
+No blockers.
 - **Team decision on blockers:** 
 
 ### Charles
