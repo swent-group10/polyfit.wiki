@@ -15,7 +15,7 @@ Add user stories to the board and create the user flows for the settings and the
 - **What did I work on?** 
 - **What am I going to work on?** \
 Create the user flow for the sign-in process.
-- **What issues are blocking me?**
+- **What issues are blocking me?** \
 No Blockers
 - **Team decision on blockers:** 
 
