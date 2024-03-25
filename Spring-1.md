@@ -21,18 +21,17 @@ No Blockers
 
 ### Mesha
 - **What did I work on?** \
-Set the GitHub repository and organization. Designed the Figma user flow for the signup screen and the weather recipe suggestion feature.
+Set the GitHub repository and organization.
 - **What am I going to work on?** \
-Develop user stories.
+Design the Figma user flow for the signup screen and the weather recipe suggestion feature. Added user stories to scrum board
 - **What issues are blocking me?** \
 No Blockers
 - **Team decision on blockers:** 
 
 ### April
-- **What did I work on?** 
-Designed in Figma the user flow for taking pictures to obtain nutritional info, sharing information about a meal, and the overview of the app. Added user story to the Scrum board.
+- **What did I work on?**
 - **What am I going to work on?** \
-Pick a user story to work on.
+Design in Figma the user flow for taking pictures to obtain nutritional info, sharing information about a meal, and the overview of the app. Added user story to the Scrum board.
 - **What issues are blocking me?** \
 No blockers.
 - **Team decision on blockers:** 
