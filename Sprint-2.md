@@ -1,6 +1,6 @@
 ##
 - **Date:** 25/03/2024
-- **Info:** This first stand-up meeting was primarily focused on the allocation of tasks among team members.
+- **Info:** 
 
 ## Team Updates
 
