@@ -52,9 +52,9 @@ N/A
 
 ### Benjamin
 - **What did I work on?** \
-Themes, shapes, and colors. Spent time learning how to easily transpose figma to Kotlin code.
+Themes, shapes, and colors. Spent time learning how to easily transpose figma M3 to Kotlin code.
 - **What am I going to work on?** \
-Wrap-up figuring out how to turn Figma into Kotlin.
+Wrap-up figuring out how to turn Figma M3 into Kotlin.
 - **What issues are blocking me?** \
 N/A
 - **Team decision on blockers:** \
