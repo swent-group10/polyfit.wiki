@@ -54,3 +54,12 @@ Integrate with the overview screen, clean up the scrum documents (retros & stand
 For UI development, hard to keep track of others' work and not conflict
 - **Team decision on blockers:** \
 Let's try to focus on building specific screens rather than fully generic components, and then build generic ones as we need them
+
+### Antoine 
+- **What did I work on?** \
+- **What am I going to work on?** \
+Cleaning the SP and BP scrum board for M1
+- **What issues are blocking me?** \
+Android emulator is buggy and doesn't work properly
+- **Team decision on blockers:** \
+
