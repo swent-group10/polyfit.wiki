@@ -8,6 +8,8 @@ If it's convenient, you can reference GitHub issue numbers.
 As a reminder, the stand-up template exists to support your team work, not to reward successes and punish failures.  
 You will earn points by just filling it, and you won't lose any points if you fill it truthfully.
 
+[Drive](https://drive.google.com/drive/u/2/folders/1-wYGWFCEqSzOmtqfvQma28l9oNvOSvg3)
+
 ## Sprints
 
 [Sprint 1](https://github.com/swent-group10/polyfit/wiki/Spring-1) \
