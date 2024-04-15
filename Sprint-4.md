@@ -18,7 +18,7 @@ N/A
 - **What did I work on?** \
 Mealviewmodel integrates with UI, prevent negative nutrients
 - **What am I going to work on?** \
-add test coverage to meal view model, UI for additional info of meal
+add test coverage to meal view model, UI for additional info of meal, modify the meal class to store dates
 - **What issues are blocking me?** \
 N/A
 - **Team decision on blockers:** \
