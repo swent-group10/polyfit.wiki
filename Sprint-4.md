@@ -1,4 +1,3 @@
-##
 - **Date:** 15/04/2024
 - **Info:** Stand-up meeting, ensuring tasks line up for goals with M2
 
