@@ -1,5 +1,5 @@
 ## 1.1 Market Research
-## What do you sell? Define your product as explicitly as possible
+### What do you sell? Define your product as explicitly as possible
 We sell a product to simplify nutritional tracking. Users can quickly take photos of their meals throughout the day, and receive information about their nutritional intake over time. Further, we connect users geographically by allowing them to share Meals to their community.
 
 ### Who needs this
