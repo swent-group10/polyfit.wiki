@@ -23,3 +23,19 @@ No
 
 ### How well do the capabilities of your technology match the need of your target market?
 Our capabilities match fairly well. To improve our food prediction, our results could be improved with higher capabilities in Machine Learning and data collection.
+
+## 1.3 Self-assessment (1-5) (5:best)
+### Is the market big enough?
+5
+
+### Is there a burning need?
+3
+
+### Can you sustain a differentiated positioning?
+3
+
+### Do you have a scalable business?
+4
+
+### Is the timing good?
+4
