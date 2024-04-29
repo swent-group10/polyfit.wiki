@@ -1,5 +1,5 @@
-- **Date:** 22/04/2024
-- **Info:** Stand-up meeting, ensuring tasks line up for goals with M2
+- **Date:** 29/04/2024
+- **Info:** Stand-up meeting, ensuring we are meeting the deadline with M2
 
 ## Team Updates
 
