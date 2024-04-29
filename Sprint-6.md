@@ -6,19 +6,19 @@
 
 ### Sharif
 - **What did I work on?** \
-Graph screen UI
+UI for the graph is mostly finished
 - **What am I going to work on?** \
-finish the graph screen by adding the sort button and set up the tests
+testing graph UI with Hilt, link the data for graph and integrate the graphs with rest of the app
 - **What issues are blocking me?** \
-Figure out how to test the graphs 
+N/A
 - **Team decision on blockers:** \
 N/A
 
 ### Mesha
 - **What did I work on?** \
-working on additional info page, it got really big and had to split it into multiple PRs. Making sure updates happens properly
+quickly, bug fix with meal viewmodel
 - **What am I going to work on?** \
-Fixing bug and summary
+Work on daily recap stream, update architecture chart, other bug fix with adding meals
 - **What issues are blocking me?** \
 N/A
 - **Team decision on blockers:** \
@@ -26,41 +26,41 @@ N/A
 
 ### April
 - **What did I work on?** \
-Added meal Tags for data class and worked on the UI for it, small bugs solved
+Made UI and UI testing for making a post
 - **What am I going to work on?** \
-Testing, create post screen (UI)
+Integrated post ViewModel with UI for making a post and testing
 - **What issues are blocking me?** \
-Jacoco testing issues
+N/A
 - **Team decision on blockers:** \
 N/A
 
 ### Charles
 - **What did I work on?** \
-Fixed APK, finished using hilt to cleanup the code, set up a local database instead of using firebase. Working on the posts.
+Finished data processing, worked on storing images on firebase
 - **What am I going to work on?**\
-Finish viewmodel for adding a post and make sure we can store all the post in Firebase database
+continue to work on storing images and help other teammates to meet the ms2 goalsd
 - **What issues are blocking me?** \
-Try to figure what the lifetime of the mealview model should be 
+N/A
 - **Team decision on blockers:** \
-
+N/A
 
 ### Benjamin
 - **What did I work on?** \
-Allergen for humans and pets, viewmodel of google MAP, managing the pushing of the posts on the firebase database and retreiving them to display them on the map
+Finished writing test for fetching post
 - **What am I going to work on?** \
-API for pet can eat food
+Working on fetching meal nearby, work on fetching the picture from database and process the image before displaying, integrate the backend for posts
 - **What issues are blocking me?** \
-Haven't found a clear solution for it. Being on the same page as the others working on the same issue
+Some issue with cloning the branch
 - **Team decision on blockers:** \
-N/A
+Worked around it by making a new branch
 
 
 ### Antoine
 - **What did I work on?** \
-Did the logo for the app
+worked on designing on figma for viewing the posts
 - **What am I going to work on?** \
-Fix the login tests, setting up the map for the posts(UI)
+Continue fixing the end to end test, work with benjo to integrate the backend
 - **What issues are blocking me?** \
-Issues with the google map API, solved now
+End to end test does not pass CI due to new changes
 - **Team decision on blockers:** \
-N/A
+Continue spending time figuring out why and ask people who did the component if needed
