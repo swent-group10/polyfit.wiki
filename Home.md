@@ -16,4 +16,5 @@ You will earn points by just filling it, and you won't lose any points if you fi
 [Sprint 2](https://github.com/swent-group10/polyfit/wiki/Sprint-2) \
 [Sprint 3](https://github.com/swent-group10/polyfit/wiki/Sprint-3) \
 [Sprint 4](https://github.com/swent-group10/polyfit/wiki/Sprint-4) \
-[Sprint 5](https://github.com/swent-group10/polyfit/wiki/Sprint-5)
+[Sprint 5](https://github.com/swent-group10/polyfit/wiki/Sprint-5) \
+[Sprint 6](https://github.com/swent-group10/polyfit/wiki/Sprint-6) 
