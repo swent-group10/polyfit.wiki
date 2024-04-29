@@ -28,7 +28,7 @@ N/A
 - **What did I work on?** \
 Made UI and UI testing for making a post
 - **What am I going to work on?** \
-Integrated post ViewModel with UI for making a post and testing
+Integrated post ViewModel with UI for making a post and testing, finalize the figma for ms2
 - **What issues are blocking me?** \
 N/A
 - **Team decision on blockers:** \
