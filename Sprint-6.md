@@ -16,9 +16,9 @@ N/A
 
 ### Mesha
 - **What did I work on?** \
-quickly, bug fix with meal viewmodel
+bug fix with meal ViewModel, worked on daily meal recap screen (in review)
 - **What am I going to work on?** \
-Work on daily recap stream, update architecture chart, other bug fix with adding meals
+Update architecture chart, another bug fix with adding meals
 - **What issues are blocking me?** \
 N/A
 - **Team decision on blockers:** \
